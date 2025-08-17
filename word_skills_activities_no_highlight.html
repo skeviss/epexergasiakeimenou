@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ιστορική εξέλιξη ηλεκτρονικών υπολογιστών - Επεξεργασία κειμένου</title>
+  <style>
+    :root{
+      --bg:#f7f7fb; --card:#ffffff; --ink:#1f2937; --muted:#6b7280; --primary:#2563eb;
+      --border:#e5e7eb;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji"; color:var(--ink); background:var(--bg)}
+    .wrapper{max-width:1200px; margin:16px auto; padding:0 12px}
+    h1{font-size:clamp(1.0rem,2.2vw,1.4rem); margin:0 0 12px}
+    .grid{display:grid; grid-template-columns:1.15fr 1fr; gap:14px}
+    @media (max-width: 900px){.grid{grid-template-columns:1fr;}}
+
+    .panel{background:var(--card); border:1px solid var(--border); border-radius:16px; padding:12px; box-shadow:0 1px 6px rgba(0,0,0,.04)}
+    .panel h2{font-size:1.02rem; margin:0 0 8px}
+    .hint{color:var(--muted); font-size:.92rem}
+
+    /* Αριστερό κείμενο */
+    .article p{line-height:1.6; margin:0 0 10px}
+    .para{position:relative; padding-left:6px}
+
+    /* Δεξιά editors */
+    .editor{display:flex; flex-direction:column; gap:8px; margin-bottom:10px}
+    .toolbar{display:flex; gap:8px; flex-wrap:wrap}
+    .btn{appearance:none; border:1px solid var(--border); background:#fff; color:var(--ink); padding:6px 10px; border-radius:10px; cursor:pointer; font-size:.92rem; transition:.15s}
+    .btn:hover{border-color:#cfd4dc}
+    .toolimg{appearance:none; border:1px solid var(--border); background:#fff; border-radius:10px; padding:6px; cursor:pointer; display:inline-flex; align-items:center; justify-content:center}
+    .toolimg:hover{border-color:#cfd4dc}
+    .toolimg svg{width:20px; height:20px; display:block}
+    .hintlist{margin:.2rem 0 .4rem 1.1rem; color:var(--muted)}
+    .hintlist li{margin:.15rem 0}
+
+    .editable{min-height:120px; border:1px solid var(--border); border-radius:12px; padding:10px; background:#fff; outline:none}
+    .editable:focus{border-color:var(--primary); box-shadow:0 0 0 3px rgba(37,99,235,.15)}
+
+    .font1{font-family: Georgia, "Times New Roman", Times, serif}
+    .font2{font-family: "Trebuchet MS", Tahoma, Verdana, Arial, sans-serif}
+    .font3{font-family: "Courier New", Courier, monospace}
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <h1>Ιστορική εξέλιξη ηλεκτρονικών υπολογιστών - Επεξεργασία κειμένου</h1>
+    <div class="grid">
+      <!-- ΑΡΙΣΤΕΡΑ: ΚΕΙΜΕΝΟ -->
+      <section class="panel article" aria-labelledby="article-title">
+        <h2 id="article-title">Κείμενο για ανάγνωση</h2>
+        <p class="hint">Διάβασε τις παραγράφους και ακολούθησε τις οδηγίες που δίνονται δίπλα.</p>
+
+        <div class="para" data-id="p1">
+          <strong>Παράγραφος 1 – Οι πρώτες μηχανές που έκαναν υπολογισμούς</strong>
+          <p>
+            Πριν από πολλά χρόνια, οι άνθρωποι χρησιμοποιούσαν απλά εργαλεία για να κάνουν υπολογισμούς, όπως ο <em>άβακας</em>.
+            Αργότερα, εφευρέθηκαν οι πρώτες μηχανές, όπως η <em>Μηχανή των Αντικυθήρων</em> στην αρχαία Ελλάδα και, πολύ πιο μετά, οι υπολογιστικές μηχανές του 19ου αιώνα.
+          </p>
+        </div>
+
+        <div class="para" data-id="p2">
+          <strong>Παράγραφος 2 – Οι πρώτοι ηλεκτρονικοί υπολογιστές</strong>
+          <p>
+            Στη δεκαετία του 1940, εμφανίστηκαν οι πρώτοι ηλεκτρονικοί υπολογιστές. Ήταν τεράστιοι, καταλάμβαναν ολόκληρα δωμάτια και μπορούσαν να κάνουν λίγες μόνο εργασίες, αλλά αποτέλεσαν το ξεκίνημα της ψηφιακής εποχής.
+          </p>
+        </div>
+
+        <div class="para" data-id="p3">
+          <strong>Παράγραφος 3 – Οι σύγχρονες συσκευές</strong>
+          <p>
+            Σήμερα, οι υπολογιστές χωράνε στο χέρι μας, όπως τα κινητά και τα tablets, και μας βοηθούν στη δουλειά και το σχολείο, στο παιχνίδι, στην επικοινωνία και στην ψυχαγωγία.
+          </p>
+        </div>
+      </section>
+
+      <!-- ΔΕΞΙΑ: 3 EDITORS / ασκήσεις -->
+      <section class="panel" aria-labelledby="editors-title">
+        <h2 id="editors-title">Δραστηριότητες</h2>
+
+        <div class="editor" data-target="p1">
+          <div><strong>Επεξεργασία 1ης παραγράφου</strong></div>
+          <ul class="hintlist">
+            <li>Χρησιμοποιώντας το δεξί κλικ του ποντικιού σου, να αντιγράψεις την <b>πρώτη</b> παράγραφο και να την επικολλήσεις στο πιο κάτω πλαίσιο.</li>
+            <li>Κάνε τα γράμματα των λέξεων <em>άβακας</em> και <em>Μηχανή των Αντικυθήρων</em> <strong>έντονα</strong>.</li>
+          </ul>
+          <div class="toolbar" role="toolbar" aria-label="Εργαλεία μορφοποίησης 1">
+            <button class="btn" data-cmd="bold" title="Έντονα (Bold)"><b>Β</b></button>
+            <button class="btn" data-cmd="italic" title="Πλάγια (Italic)"><i>Ι</i></button>
+            <button class="btn" data-cmd="underline" title="Υπογράμμιση (Underline)"><u>Υ</u></button>
+            <button class="toolimg" data-clear title="Καθάρισε μορφοποίηση" aria-label="Καθάρισε μορφοποίηση">
+              <svg viewBox="0 0 24 24"><path d="M3 17l6-6 8 8H9z"/><path d="M14 3l7 7-4 4-7-7z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            </button>
+            <button class="toolimg" data-empty title="Άδειασμα" aria-label="Άδειασμα">
+              <svg viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 11v6M14 11v6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            </button>
+          </div>
+          <div class="editable font1" contenteditable="true" aria-label="Πλαίσιο επεξεργασίας 1"></div>
+        </div>
+
+        <div class="editor" data-target="p2">
+          <div><strong>Επεξεργασία 2ης παραγράφου</strong></div>
+          <ul class="hintlist">
+            <li>Χρησιμοποιώντας το δεξί κλικ του ποντικιού σου, να αντιγράψεις τη <b>δεύτερη</b> παράγραφο και να την επικολλήσεις στο πιο κάτω πλαίσιο.</li>
+            <li>Κάνε τη φράση <em>"εμφανίστηκαν οι πρώτοι ηλεκτρονικοί υπολογιστές"</em> <em>πλάγια</em>.</li>
+          </ul>
+          <div class="toolbar" role="toolbar" aria-label="Εργαλεία μορφοποίησης 2">
+            <button class="btn" data-cmd="bold"><b>Β</b></button>
+            <button class="btn" data-cmd="italic"><i>Ι</i></button>
+            <button class="btn" data-cmd="underline"><u>Υ</u></button>
+            <button class="toolimg" data-clear title="Καθάρισε μορφοποίηση" aria-label="Καθάρισε μορφοποίηση">
+              <svg viewBox="0 0 24 24"><path d="M3 17l6-6 8 8H9z"/><path d="M14 3l7 7-4 4-7-7z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            </button>
+            <button class="toolimg" data-empty title="Άδειασμα" aria-label="Άδειασμα">
+              <svg viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 11v6M14 11v6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            </button>
+          </div>
+          <div class="editable font2" contenteditable="true" aria-label="Πλαίσιο επεξεργασίας 2"></div>
+        </div>
+
+        <div class="editor" data-target="p3">
+          <div><strong>Επεξεργασία 3ης παραγράφου</strong></div>
+          <ul class="hintlist">
+            <li>Χρησιμοποιώντας το δεξί κλικ του ποντικιού σου, να αντιγράψεις την <b>τρίτη</b> παράγραφο και να την επικολλήσεις στο πιο κάτω πλαίσιο.</li>
+            <li><u>Υπογράμμισε</u> το κομμάτι που εξηγεί πώς χρησιμοποιούνται σήμερα οι υπολογιστές.</li>
+          </ul>
+          <div class="toolbar" role="toolbar" aria-label="Εργαλεία μορφοποίησης 3">
+            <button class="btn" data-cmd="bold"><b>Β</b></button>
+            <button class="btn" data-cmd="italic"><i>Ι</i></button>
+            <button class="btn" data-cmd="underline"><u>Υ</u></button>
+            <button class="toolimg" data-clear title="Καθάρισε μορφοποίηση" aria-label="Καθάρισε μορφοποίηση">
+              <svg viewBox="0 0 24 24"><path d="M3 17l6-6 8 8H9z"/><path d="M14 3l7 7-4 4-7-7z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            </button>
+            <button class="toolimg" data-empty title="Άδειασμα" aria-label="Άδειασμα">
+              <svg viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 11v6M14 11v6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            </button>
+          </div>
+          <div class="editable font3" contenteditable="true" aria-label="Πλαίσιο επεξεργασίας 3"></div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    // Εργαλεία editors (bold/italic/underline/clear/empty)
+    document.querySelectorAll('.editor').forEach(section=>{
+      const area = section.querySelector('.editable');
+      section.querySelectorAll('[data-cmd]').forEach(btn=>{
+        btn.addEventListener('click', ()=>{
+          area.focus(); document.execCommand(btn.getAttribute('data-cmd'), false, null);
+        });
+      });
+      section.querySelector('[data-clear]').addEventListener('click', ()=>{
+        area.focus(); document.execCommand('removeFormat', false, null);
+      });
+      section.querySelector('[data-empty]').addEventListener('click', ()=>{
+        area.innerHTML=''; area.focus();
+      });
+    });
+  </script>
+</body>
+</html>
